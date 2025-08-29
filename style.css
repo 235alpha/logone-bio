@@ -1,0 +1,477 @@
+/* Styles généraux */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background-color: #4CAF50;
+    color: white;
+    padding: 1rem 0;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+header .logo {
+    font-size: 2em;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+}
+
+header nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+header nav ul li {
+    margin: 0 15px;
+}
+
+header nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 5px 0;
+    transition: color 0.3s ease;
+}
+
+header nav ul li a:hover {
+    color: #d4edda;
+}
+
+/* Main content */
+main {
+    padding: 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Section Intro */
+.intro {
+    text-align: center;
+    padding: 60px 20px;
+    background: linear-gradient(to right, #e8f5e9, #c8e6c9);
+    border-radius: 10px;
+    margin-bottom: 40px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.intro h1 {
+    color: #2e7d32;
+    font-size: 3em;
+    margin-bottom: 20px;
+}
+
+.intro p {
+    font-size: 1.2em;
+    color: #555;
+    max-width: 800px;
+    margin: 0 auto 30px auto;
+}
+
+.intro button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 1.1em;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.intro button:hover {
+    background-color: #45a049;
+}
+
+/* Sections principales */
+.nos-produits, .vision-mission, .choisir-mossolessi, .equipe, .contact-section {
+    padding: 40px 20px;
+    margin-bottom: 40px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+h2 {
+    text-align: center;
+    color: #388e3c;
+    font-size: 2.5em;
+    margin-bottom: 40px;
+    position: relative;
+}
+
+h2::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    bottom: -10px;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 3px;
+    background-color: #4CAF50;
+    border-radius: 2px;
+}
+
+/* Section Nos Produits */
+.liste-produits {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    justify-content: center;
+}
+
+.carte-produit {
+    background-color: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.carte-produit:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+.carte-produit img {
+    max-width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+.carte-produit h3 {
+    color: #2e7d32;
+    font-size: 1.5em;
+    margin-bottom: 10px;
+}
+
+.carte-produit p {
+    font-size: 0.95em;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.carte-produit .prix {
+    font-weight: bold;
+    color: #e67e22;
+    font-size: 1.2em;
+    margin-bottom: 20px;
+}
+
+.carte-produit button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.carte-produit button:hover {
+    background-color: #45a049;
+}
+
+/* Section Vision, Mission, Valeurs */
+.blocs-engagement {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    text-align: center;
+}
+
+.bloc {
+    background-color: #e8f5e9;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.bloc img {
+    max-width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.bloc h3 {
+    color: #2e7d32;
+    font-size: 1.8em;
+    margin-bottom: 15px;
+}
+
+.bloc p {
+    color: #555;
+}
+
+/* Section Pourquoi choisir Mossolessi */
+.choisir-mossolessi .contenu-choisir {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    align-items: center;
+    justify-content: center;
+}
+
+.choisir-mossolessi .texte-choisir {
+    flex: 1;
+    min-width: 300px;
+}
+
+.choisir-mossolessi .texte-choisir h2 {
+    text-align: left;
+    margin-left: 0;
+    margin-right: auto;
+    margin-bottom: 20px;
+}
+
+.choisir-mossolessi .texte-choisir h2::after {
+    left: 0;
+    transform: translateX(0);
+}
+
+.choisir-mossolessi .texte-choisir p {
+    font-size: 1.1em;
+    margin-bottom: 20px;
+}
+
+.choisir-mossolessi .texte-choisir ul {
+    list-style: none;
+    padding: 0;
+}
+
+.choisir-mossolessi .texte-choisir ul li {
+    background-color: #f0fdf0;
+    margin-bottom: 10px;
+    padding: 10px 15px;
+    border-left: 5px solid #4CAF50;
+    border-radius: 5px;
+    color: #333;
+    font-weight: 500;
+}
+
+.choisir-mossolessi .carte-info {
+    background-color: #4CAF50;
+    color: white;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    min-width: 300px;
+    max-width: 400px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.choisir-mossolessi .carte-info h3 {
+    font-size: 1.8em;
+    margin-bottom: 15px;
+}
+
+.choisir-mossolessi .carte-info p {
+    font-size: 1.1em;
+    margin-bottom: 10px;
+}
+
+.choisir-mossolessi .carte-info h4 {
+    font-size: 1.3em;
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+.choisir-mossolessi .carte-info .btn-contacter {
+    display: inline-block;
+    background-color: white;
+    color: #4CAF50;
+    padding: 12px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 20px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.choisir-mossolessi .carte-info .btn-contacter:hover {
+    background-color: #f0f0f0;
+    color: #2e7d32;
+}
+
+/* Section Notre Équipe */
+.equipe .membres-equipe {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    justify-content: center;
+}
+
+.equipe .membre {
+    text-align: center;
+    background-color: #f9f9f9;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease;
+}
+
+.equipe .membre:hover {
+    transform: translateY(-5px);
+}
+
+.equipe .membre img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #4CAF50;
+    margin-bottom: 15px;
+}
+
+.equipe .membre h3 {
+    color: #2e7d32;
+    font-size: 1.4em;
+    margin-bottom: 5px;
+}
+
+.equipe .membre p {
+    color: #777;
+    font-style: italic;
+}
+
+/* Section Contact */
+.contact-section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.contact-section h2 {
+    margin-bottom: 40px;
+}
+
+.contact-form {
+    max-width: 600px;
+    margin: auto;
+    background-color: #e8f5e9;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: left;
+}
+
+.contact-form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #388e3c;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea {
+    width: calc(100% - 20px);
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1em;
+}
+
+.contact-form textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.contact-form button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 1.1em;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    width: 100%;
+}
+
+.contact-form button:hover {
+    background-color: #45a049;
+}
+
+/* Footer */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+    box-shadow: 0 -2px 5px rgba(0,0,0,0.2);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+    }
+    header nav ul {
+        margin-top: 15px;
+    }
+    header nav ul li {
+        margin: 0 10px 10px 10px;
+    }
+    .intro h1 {
+        font-size: 2.5em;
+    }
+    h2 {
+        font-size: 2em;
+    }
+    .choisir-mossolessi .contenu-choisir {
+        flex-direction: column;
+    }
+    .choisir-mossolessi .texte-choisir h2 {
+        text-align: center;
+    }
+    .choisir-mossolessi .texte-choisir h2::after {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+}
+
+@media (max-width: 480px) {
+    header .logo {
+        font-size: 1.8em;
+    }
+    .intro h1 {
+        font-size: 2em;
+    }
+    .intro p {
+        font-size: 1em;
+    }
+    .carte-produit, .bloc, .membre {
+        padding: 15px;
+    }
+    .carte-produit h3 {
+        font-size: 1.3em;
+    }
+    .choisir-mossolessi .carte-info {
+        padding: 20px;
+    }
+}
